@@ -1,0 +1,11 @@
+# ROS workspace generated folders
+build/
+install/
+log/
+.devel/
+.rosinstall
+*.pyc
+__pycache__/
+.vscode/
+*.swp
+*.swo
